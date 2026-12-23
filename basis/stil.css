@@ -25,3 +25,4 @@ footer{padding:24px 0;border-top:1px solid var(--line);flex-wrap:wrap;align-item
 @media(max-width:365px){header a+a{display:none}fieldset div{flex-direction:column}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(max-width:600px){.hero small{background:#101718db;padding:6px 9px;border-radius:6px}.hero h1{text-shadow:0 2px 18px #091416b3}}
+.kontakt{border-top:1px solid var(--line);margin-top:26px;padding-top:26px}.kontakt h3{margin:0;font:32px/1.05 Linie}.kontakt p:not(.hint){margin:12px 0 20px;font-size:17px}#mail{display:block;width:100%;margin:8px 0 18px;font:16px Team;color:white;padding:14px 10px;border:1px solid #495958;border-radius:10px;background:#101819}#survey{scroll-margin-top:12px}@media(max-width:600px){.hero div{padding-top:210px}.hero p{max-width:21em}}
