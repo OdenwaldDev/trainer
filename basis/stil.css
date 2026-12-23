@@ -60,3 +60,10 @@ button:disabled{opacity:.68}
 @media(max-width:600px){dialog{margin:auto auto 0;width:100%;max-width:none;max-height:96dvh;border-radius:24px 24px 0 0}#survey{padding-bottom:calc(26px + env(safe-area-inset-bottom))}header a{font-size:14px}.leiste{padding:4px 12px}.slide p{font-size:16px}.slide small{letter-spacing:.07em}}
 @media(max-width:360px){.top{font-size:13px}header img{width:42px}.fields{grid-template-columns:1fr}#save{font-size:16px;padding:16px 12px}}
 @media(prefers-reduced-motion:reduce){progress::-webkit-progress-value{transition:none}}
+
+.kosten{display:block;color:var(--mint);font-size:.87em;margin-top:12px}
+#extern{margin-top:20px}#extern[hidden]{display:none}
+#verein{width:100%;margin-top:6px;padding:12px;font:inherit;color:white;border:1px solid #728782;border-radius:12px;background:#141d1f}
+#vereinHilfe{font-size:15px;margin:6px 0 12px}
+#treffer button{display:block;width:100%;padding:12px 4px;color:var(--mint);font:inherit;text-align:left;background:none;border:0;border-bottom:1px solid var(--line)}
+#weiter{width:100%;margin-top:14px}
